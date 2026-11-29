@@ -169,6 +169,9 @@ footer{
     #div3 h1{
         font-size: 14px;
     }
+    #div3 p{
+        font-size: 8px;
+    }
 }
 
 /* Small phones */
