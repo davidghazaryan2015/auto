@@ -161,15 +161,15 @@ footer{
     footer h2 {
         font-size: 17px;
     }
-       #div3{
+       .div3{
         font-size: 8px;
         width: 90%;
         padding: 10px;
     }
-    #div3 h1{
+    .div3 h1{
         font-size: 14px;
     }
-    #div3 p{
+    .div3 p{
         font-size: 8px;
     }
 }
