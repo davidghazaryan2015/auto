@@ -99,7 +99,7 @@ footer{
 
 /* Mobile responsive design */
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 900px) {
 
     #menu {
         height: auto;
@@ -160,6 +160,14 @@ footer{
 
     footer h2 {
         font-size: 17px;
+    }
+       #div3{
+        font-size: 8px;
+        width: 90%;
+        padding: 10px;
+    }
+    #div3 h1{
+        font-size: 14px;
     }
 }
 
